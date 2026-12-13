@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>金马伦农场转型备忘</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a memo between two adults doing business; formal, plain, unhurried
+   IDEA a printed memorandum on good paper, the kind a consultant hands across the table
+   PICTURE none; the sheet itself, its rules and margins carry it
+   COLOUR textured paper ground he supplied, black ink, one grey for labels; the studio logo is the only colour
+   TYPE Noto Serif SC throughout, weight contrast only
+   LAYOUT one A4-proportioned sheet centred on a quiet surround; on a phone the sheet goes edge to edge */
+:root{color-scheme:light;--desk:#e9e7e2;--paper:#fff;--ink:#1a1a1a;--mute:#6b6b6b;--rule:#1a1a1a;--hair:#d6d3cc}
+*{box-sizing:border-box;min-width:0}
+body{background:#f4f4f2 url("paper.jpg") center top/1200px auto repeat;color:var(--ink);font:16px/1.95 "Noto Serif SC","Songti SC","SimSun",serif;margin:0;overflow-x:clip;padding-block:clamp(16px,5vw,64px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.sheet{max-width:820px;margin:0 auto;color:var(--ink);padding:clamp(28px,8vw,88px) clamp(22px,8vw,96px)}
+h1{font-size:clamp(30px,4.5vw,40px);font-weight:900;letter-spacing:.5em;margin:0 0 28px;text-align:center;padding-left:.5em}
+.meta{border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 0;margin:0 0 28px}
+.meta div{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:0 12px}
+.meta dt{color:var(--mute);letter-spacing:1em;white-space:nowrap}
+.meta dd{margin:0}
+h2{font-size:19px;font-weight:900;margin:40px 0 10px;letter-spacing:.05em}
+p{margin:0 0 14px;text-align:justify}
+li,p,td{text-wrap:pretty}
+ol{margin:0 0 14px;padding:0;list-style:none;counter-reset:i}
+ol>li{counter-increment:i;display:grid;grid-template-columns:2em minmax(0,1fr);text-align:justify;margin-bottom:6px}
+ol>li::before{content:counter(i) "．"}
+ol.paren>li::before{content:"（" counter(i) "）";font-size:14px;padding-top:2px}
+ol.paren>li{grid-template-columns:2.6em minmax(0,1fr)}
+.k{font-weight:600}
+.scroll{overflow-x:auto;margin:6px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.75}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--hair)}
+thead th{font-weight:600;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+tbody tr:last-child td{border-bottom:1px solid var(--rule)}
+td.nw{white-space:nowrap}
+.note{font-size:14px;color:var(--mute)}
+.sign{margin-top:56px;display:flex;justify-content:flex-end;align-items:center;gap:18px}
+.sign img{width:64px;height:auto}
+.sign div{text-align:right;line-height:1.8}
+@media(max-width:600px){body{padding:0}.sheet{box-shadow:none}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--hair)}.stack td{border:0;padding:2px 0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px}.stack td::before{content:attr(data-l);color:var(--mute);font-size:14px}.stack tbody tr:last-child{border-bottom:1px solid var(--rule)}.stack tbody tr:last-child td{border:0}}
+@media print{body{background:#fff;padding:0}.sheet{box-shadow:none;max-width:none;padding:0}}
+</style>
+
+</head>
+<body>
+<article class="sheet">
+<h1>备忘录</h1>
+<dl class="meta">
+  <div><dt>致</dt><dd>金马伦有机农场　蔡先生暨夫人</dd></div>
+  <div><dt>电话</dt><dd>019xxxx321</dd></div>
+  <div><dt>由</dt><dd>策之工作室　林子策</dd></div>
+  <div><dt>日期</dt><dd>2026 年 12 月 13 日</dd></div>
+  <div><dt>事由</dt><dd>有机农场营运数字化与品牌规划对谈纪要</dd></div>
+</dl>
+
+<p>12 月 13 日下午在贵园的谈话，整理如下，供双方核对。内容如有出入，请直接指正，我据此修订。</p>
+
+<h2>一、现况</h2>
+<ol>
+  <li><span><span class="k">种植</span>　园内种植约二三十种有机蔬菜，以配合超市上架所需的品种数量。</span></li>
+  <li><span><span class="k">施肥</span>　不使用动物粪肥。已购入蚯蚓五公斤（约 RM1,000），将外购堆肥再经蚯蚓分解，取蚓粪及肥水施用，计划分三个阶段推行。</span></li>
+  <li><span><span class="k">来源</span>　凡贴本园标签的产品，均为本园自产，不向其他农场收购。</span></li>
+  <li><span><span class="k">客群</span>　早期在农夫市集直销时，约三成顾客为癌症患者。</span></li>
+  <li><span><span class="k">通路</span>　以有机专门店为主，采买断制，收货时如有损坏由本园补货。Village Grocer 全马约五十家分店，目前进驻其中四家新分店，采寄卖制，滞销与损耗由本园承担，因此不列为发展重点。各销售点订量小，物流成本偏高。</span></li>
+  <li><span><span class="k">开单</span>　订单由工人手抄，蔡先生每日需一至两小时在旧有开单系统处理，该系统须插 USB 加密钥匙方能开启，蔡先生出国期间难以处理。目前未留存各店进货及品项销量记录。</span></li>
+</ol>
+
+<h2>二、第一阶段：开单系统（优先）</h2>
+<p>采用网页形式，不开发手机应用程序：免安装，无平台抽成，经 WhatsApp 传送链接即可使用。功能需求如下：</p>
+<ol class="paren">
+  <li><span>客户以手机开启链接登入下单，送出后手机留存单据。</span></li>
+  <li><span>每期可上架、下架品项，缺货品项当期不显示。</span></li>
+  <li><span>收成不足时，实发数量可少于订购数量，系统照实记录。</span></li>
+  <li><span>工人以平板开单，界面以图示为主，核对无误后一键送出。</span></li>
+  <li><span>所有订单自动存档，可查各店进货及各品项销量。</span></li>
+  <li><span>蔡先生不在园内或出国期间，开单作业照常进行。</span></li>
+</ol>
+<div class="scroll"><table>
+  <thead><tr><th>时间</th><th>事项</th></tr></thead>
+  <tbody>
+    <tr><td class="nw" data-l="时间">12 月 13 日晚</td><td data-l="事项">蔡先生提供旧开单系统及近一年单据</td></tr>
+    <tr><td class="nw" data-l="时间">12 月 14 日下山前</td><td data-l="事项">林子策提交开单界面初稿</td></tr>
+    <tr><td class="nw" data-l="时间">试行期</td><td data-l="事项">新旧两套并行，确认无误后切换</td></tr>
+    <tr><td class="nw" data-l="时间">其后</td><td data-l="事项">日常维护由石涛接手；一月返乡期间由林子策协助上手</td></tr>
+  </tbody>
+</table></div>
+<p class="note">旧系统如可沿用，即在其基础上扩充；否则另建简易系统。</p>
+
+<h2>三、第二阶段：品牌与生产透明化（待议）</h2>
+<ol>
+  <li><span>对外说明以本园自身做法为主，不涉及同业比较。</span></li>
+  <li><span>建议将认证资料、施肥方式与自产承诺整理成简介，供有机店及中间商参阅。</span></li>
+  <li><span>评估以太阳能摄像机记录单一作物自播种至收成的过程，视成本再定。</span></li>
+  <li><span>影像拍摄可视石涛、思瑞假期时间协助，不设期限。</span></li>
+</ol>
+
+<h2>四、暂缓事项</h2>
+<div class="scroll"><table class="stack">
+  <thead><tr><th>事项</th><th>暂缓原因</th><th>重启条件（建议）</th></tr></thead>
+  <tbody>
+    <tr><td data-l="事项">委托软件公司开发</td><td data-l="原因">费用高，完成后难以配合现场调整</td><td data-l="重启条件">自建系统不敷使用时</td></tr>
+    <tr><td data-l="事项">聘请广告导演拍摄</td><td data-l="原因">现阶段预算不足</td><td data-l="重启条件">营收达一定规模</td></tr>
+    <tr><td data-l="事项">网红式日常影片</td><td data-l="原因">蔡先生认为过于商业化，不符本园风格</td><td data-l="重启条件">不重启</td></tr>
+    <tr><td data-l="事项">医院、月子中心及酒店通路</td><td data-l="原因">须提供营养数据与化验报告，并须培训厨师、撰写提案，费用与人力皆难负担</td><td data-l="重启条件">蚓粪种植达到可供展示的规模</td></tr>
+    <tr><td data-l="事项">采收前产量预估与自动排单</td><td data-l="原因">产量波动可达一倍，且需完整的田间记录</td><td data-l="重启条件">开单系统运作稳定、记录成为常规</td></tr>
+    <tr><td data-l="事项">扩大连锁超市铺货</td><td data-l="原因">寄卖制下损耗由本园承担</td><td data-l="重启条件">仅考虑客群相符的新分店</td></tr>
+  </tbody>
+</table></div>
+
+<h2>五、学生参访</h2>
+<p>蔡先生表示可邀请咖啡同好前来交流，不收费用。林子策将向学校申请 van 车并提交计划书，带咖啡甜点课学生上山参访。</p>
+
+<h2>六、待办</h2>
+<div class="scroll"><table class="stack">
+  <thead><tr><th>负责</th><th>事项</th><th>期限</th></tr></thead>
+  <tbody>
+    <tr><td class="nw" data-l="负责">蔡先生</td><td data-l="事项">提供旧开单系统（含加密钥匙）及近一年单据</td><td class="nw" data-l="期限">12 月 13 日晚</td></tr>
+    <tr><td class="nw" data-l="负责">蔡先生</td><td data-l="事项">核对本备忘录，回复确认或修正</td><td class="nw" data-l="期限">收阅后</td></tr>
+    <tr><td class="nw" data-l="负责">林子策</td><td data-l="事项">分析旧系统格式，提交开单界面初稿</td><td class="nw" data-l="期限">12 月 14 日下山前</td></tr>
+    <tr><td class="nw" data-l="负责">林子策</td><td data-l="事项">联系石涛，商讨假期参与系统维护</td><td class="nw" data-l="期限">一月前</td></tr>
+  </tbody>
+</table></div>
+
+<div class="sign">
+  <div>策之工作室　林子策<br>2026 年 12 月 13 日</div>
+  <img data-cezhi-logo="LOGO4紫气东来" src="data:image/webp;base64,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" alt="策之工作室标志">
+</div>
+</article>
+</body>
+</html>
