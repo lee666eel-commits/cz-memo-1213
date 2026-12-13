@@ -16,7 +16,8 @@
    LAYOUT one A4-proportioned sheet centred on a quiet surround; on a phone the sheet goes edge to edge */
 :root{color-scheme:light;--desk:#e9e7e2;--paper:#fff;--ink:#1a1a1a;--mute:#6b6b6b;--rule:#1a1a1a;--hair:#d6d3cc}
 *{box-sizing:border-box;min-width:0}
-body{background:#f4f4f2 url("paper.jpg") center top/1200px auto repeat;color:var(--ink);font:16px/1.95 "Noto Serif SC","Songti SC","SimSun",serif;margin:0;overflow-x:clip;padding-block:clamp(16px,5vw,64px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+body{background:#fff;color:var(--ink);font:16px/1.95 "Noto Serif SC","Songti SC","SimSun",serif;margin:0;overflow-x:clip;padding-block:clamp(16px,5vw,64px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("paper.jpg") center/cover no-repeat;opacity:.42}
 .sheet{max-width:820px;margin:0 auto;color:var(--ink);padding:clamp(28px,8vw,88px) clamp(22px,8vw,96px)}
 h1{font-size:clamp(30px,4.5vw,40px);font-weight:900;letter-spacing:.5em;margin:0 0 28px;text-align:center;padding-left:.5em}
 .meta{border-top:2px solid var(--rule);border-bottom:1px solid var(--rule);padding:14px 0;margin:0 0 28px}
@@ -43,7 +44,7 @@ td.nw{white-space:nowrap}
 .sign img{width:64px;height:auto}
 .sign div{text-align:right;line-height:1.8}
 @media(max-width:600px){body{padding:0}.sheet{box-shadow:none}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--hair)}.stack td{border:0;padding:2px 0;display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px}.stack td::before{content:attr(data-l);color:var(--mute);font-size:14px}.stack tbody tr:last-child{border-bottom:1px solid var(--rule)}.stack tbody tr:last-child td{border:0}}
-@media print{body{background:#fff;padding:0}.sheet{box-shadow:none;max-width:none;padding:0}}
+@media print{body::before{display:none}body{background:#fff;padding:0}.sheet{box-shadow:none;max-width:none;padding:0}}
 </style>
 
 </head>
